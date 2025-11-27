@@ -1,0 +1,551 @@
+invoice_id,date,region,product,category,quantity,unit_price,channel
+INV1000,2023-04-13,North,Headphones,Electronics,4,951.21,Online
+INV1001,2023-04-17,South,T-Shirt,Clothing,8,602.67,Online
+INV1002,2023-04-13,West,Smartphone,Electronics,3,108.98,Online
+INV1003,2023-03-29,South,Shoes,Clothing,5,605.1,Online
+INV1004,2023-06-01,South,Tennis Racket,Sports,3,30.38,Retail
+INV1005,2023-09-15,East,Laptop,Electronics,8,834.12,Retail
+INV1006,2023-10-21,East,Dining Table,Home,2,190.01,Online
+INV1007,2023-10-04,East,Smartphone,Electronics,1,311.2,Retail
+INV1008,2023-01-22,North,Chair,Home,9,298.32,Retail
+INV1009,2023-02-28,North,Running Shoes,Sports,3,388.64,Online
+INV1010,2023-09-01,West,Tablet,Electronics,9,55.99,Retail
+INV1011,2023-11-03,East,T-Shirt,Clothing,7,178.82,Online
+INV1012,2023-06-16,South,Sofa,Home,2,949.4,Online
+INV1013,2023-11-12,North,Basketball,Sports,2,391.56,Retail
+INV1014,2023-12-12,East,Jacket,Clothing,5,238.58,Retail
+INV1015,2023-04-02,South,Sofa,Home,7,613.9,Online
+INV1016,2023-09-21,South,Dress,Clothing,3,910.23,Retail
+INV1017,2023-02-19,East,Jacket,Clothing,8,757.81,Online
+INV1018,2023-02-23,South,Headphones,Electronics,4,193.01,Retail
+INV1019,2023-07-10,East,Laptop,Electronics,2,777.38,Retail
+INV1020,2023-06-11,South,Cricket Bat,Sports,4,601.92,Retail
+INV1021,2023-10-31,South,Dining Table,Home,8,574.74,Online
+INV1022,2023-09-09,East,Running Shoes,Sports,9,961.56,Retail
+INV1023,2023-08-01,East,Jeans,Clothing,2,544.3,Retail
+INV1024,2023-10-07,North,Smartphone,Electronics,9,288.13,Online
+INV1025,2023-02-10,South,Running Shoes,Sports,1,25.48,Online
+INV1026,2023-01-09,West,Running Shoes,Sports,8,400.93,Retail
+INV1027,2023-05-16,East,Smartphone,Electronics,8,23.94,Retail
+INV1028,2023-03-22,East,Headphones,Electronics,8,731.72,Retail
+INV1029,2023-10-16,South,Football,Sports,5,927.04,Retail
+INV1030,2023-02-10,South,Headphones,Electronics,7,851.54,Online
+INV1031,2023-09-25,South,Dining Table,Home,2,104.46,Online
+INV1032,2023-03-03,East,Football,Sports,8,669.26,Online
+INV1033,2023-06-21,East,Dining Table,Home,8,281.97,Retail
+INV1034,2023-02-04,South,Smartphone,Electronics,1,389.1,Retail
+INV1035,2023-05-11,North,Jeans,Clothing,1,724.51,Retail
+INV1036,2023-09-12,South,Lamp,Home,7,506.26882568807343,Retail
+INV1037,2023-07-26,South,Jacket,Clothing,3,41.11,Retail
+INV1038,2023-08-19,East,Running Shoes,Sports,1,321.21,Retail
+INV1039,2023-04-06,North,Jeans,Clothing,4,908.49,Online
+INV1040,2023-08-19,East,Tablet,Electronics,4,943.43,Online
+INV1041,2023-11-23,South,Smartphone,Electronics,3,169.61,Online
+INV1042,2023-03-07,South,Smartphone,Electronics,9,114.44,Retail
+INV1043,2023-10-11,North,Jacket,Clothing,4,893.63,Retail
+INV1044,2023-11-27,South,Shoes,Clothing,7,897.13,Retail
+INV1045,2023-08-19,South,Cricket Bat,Sports,1,279.41,Online
+INV1046,2023-10-10,North,Camera,Electronics,9,819.83,Retail
+INV1047,2023-08-21,West,Cricket Bat,Sports,3,16.88,Online
+INV1048,2023-05-17,North,Camera,Electronics,5,695.51,Retail
+INV1049,2023-08-22,North,Jeans,Clothing,8,943.48,Online
+INV1050,2023-06-09,West,Dress,Clothing,8,705.99,Online
+INV1051,2023-04-23,East,Tennis Racket,Sports,1,261.38,Online
+INV1052,2023-09-25,West,Smartphone,Electronics,7,502.28,Online
+INV1053,2023-04-23,North,Jeans,Clothing,5,291.99,Retail
+INV1054,2023-03-22,West,Tennis Racket,Sports,1,976.85,Retail
+INV1055,2023-08-08,North,Dress,Clothing,6,42.72,Online
+INV1056,2023-08-12,West,Bed,Home,1,638.01,Retail
+INV1057,2023-05-06,West,Tennis Racket,Sports,2,535.63,Online
+INV1058,2023-08-06,East,T-Shirt,Clothing,6,249.63,Online
+INV1059,2023-11-20,East,Smartphone,Electronics,7,764.0,Retail
+INV1060,2023-05-03,South,Tablet,Electronics,1,730.93,Online
+INV1061,2023-10-07,South,Tablet,Electronics,5,635.98,Online
+INV1062,2023-07-17,South,Football,Sports,6,540.42,Online
+INV1063,2023-08-28,North,Camera,Electronics,1,159.21,Retail
+INV1064,2023-07-06,East,Jacket,Clothing,6,698.85,Online
+INV1065,2023-09-16,East,Tennis Racket,Sports,4,332.7,Retail
+INV1066,2023-12-12,West,Sofa,Home,3,811.41,Online
+INV1067,2023-05-28,West,Smartphone,Electronics,7,182.62,Online
+INV1068,2023-05-08,East,Jacket,Clothing,7,937.36,Online
+INV1069,2023-05-09,South,Chair,Home,9,122.34,Online
+INV1070,2023-05-31,West,Lamp,Home,3,236.26,Online
+INV1071,2023-05-24,East,Laptop,Electronics,9,521.47,Retail
+INV1072,2023-01-02,North,Tablet,Electronics,1,102.17,Online
+INV1073,2023-05-20,East,Lamp,Home,5,901.41,Online
+INV1074,2023-01-09,East,Jacket,Clothing,9,355.72,Retail
+INV1075,2023-10-31,East,Smartphone,Electronics,3,857.76,Retail
+INV1076,2023-02-23,East,Smartphone,Electronics,8,888.89,Retail
+INV1077,2023-04-26,South,Dining Table,Home,1,170.01,Retail
+INV1078,2023-04-14,West,Smartphone,Electronics,4,584.88,Online
+INV1079,2023-04-22,South,Headphones,Electronics,9,666.87,Online
+INV1080,2023-12-15,West,T-Shirt,Clothing,2,169.2,Retail
+INV1081,2023-12-04,East,Headphones,Electronics,2,694.98,Online
+INV1082,2023-07-27,South,Cricket Bat,Electronics,9,184.17,Retail
+INV1083,2023-03-09,South,Jeans,Clothing,1,498.95,Online
+INV1084,2023-10-31,West,Laptop,Electronics,4,372.8,Retail
+INV1085,2023-05-15,West,Jacket,Clothing,3,661.04,Online
+INV1086,2023-02-02,North,Football,Sports,3,639.97,Retail
+INV1087,2023-01-22,East,Dress,Clothing,6,979.1,Retail
+INV1088,2023-02-20,East,Jeans,Clothing,6,907.04,Online
+INV1089,2023-01-27,South,Basketball,Sports,2,356.58,Retail
+INV1090,2023-04-07,North,Chair,Home,1,203.29,Retail
+INV1091,2023-11-13,East,Smartphone,Electronics,3,576.28,Retail
+INV1092,2023-07-11,South,Sofa,Home,1,53.17,Online
+INV1093,2023-06-21,West,Chair,Home,5,884.66,Retail
+INV1094,2023-08-21,North,Running Shoes,Sports,5,929.04,Online
+INV1095,2023-10-29,East,Camera,Electronics,5,576.57,Online
+INV1096,2023-07-07,South,Bed,Home,1,84.59,Online
+INV1097,2023-09-10,East,Sofa,Home,5,199.0,Retail
+INV1098,2023-06-10,East,Basketball,Sports,3,177.8,Retail
+INV1099,2023-10-08,East,Jeans,Clothing,6,699.07,Retail
+INV1100,2023-12-26,West,Shoes,Clothing,8,216.83,Retail
+INV1101,2023-12-08,West,Headphones,Electronics,7,148.68,Retail
+INV1102,2023-06-04,South,Running Shoes,Sports,2,329.33,Retail
+INV1103,2023-04-14,West,Cricket Bat,Sports,1,145.26,Online
+INV1104,2023-09-03,West,T-Shirt,Clothing,7,300.66,Retail
+INV1105,2023-09-04,East,Laptop,Electronics,3,263.64,Retail
+INV1106,2023-01-13,South,Jeans,Clothing,7,506.5,Online
+INV1107,2023-06-22,North,Dress,Clothing,4,653.46,Online
+INV1108,2023-05-22,West,Running Shoes,Sports,3,344.62,Online
+INV1109,2023-04-02,West,Cricket Bat,Sports,2,103.04,Online
+INV1110,2023-08-03,South,Smartphone,Electronics,6,334.87,Retail
+INV1111,2023-07-05,South,Shoes,Clothing,6,594.92,Retail
+INV1112,2023-12-08,North,T-Shirt,Clothing,1,46.97,Retail
+INV1113,2023-11-22,South,Running Shoes,Sports,6,541.71,Retail
+INV1114,2023-04-11,West,Running Shoes,Sports,1,829.59,Retail
+INV1115,2023-03-01,South,Cricket Bat,Sports,5,462.69,Retail
+INV1116,2023-09-19,South,Lamp,Home,4,417.24,Retail
+INV1117,2023-12-21,South,Bed,Home,7,146.97,Online
+INV1118,2023-05-24,East,Jacket,Clothing,2,521.14,Retail
+INV1119,2023-06-07,East,Laptop,Electronics,3,506.26882568807343,Online
+INV1120,2023-11-15,South,Tennis Racket,Sports,3,444.58,Online
+INV1121,2023-12-12,North,Cricket Bat,Sports,5,192.49,Retail
+INV1122,2023-11-14,West,Football,Sports,7,434.03,Online
+INV1123,2023-05-09,West,Running Shoes,Sports,1,447.93,Online
+INV1124,2023-04-06,West,Football,Sports,6,717.45,Retail
+INV1125,2023-08-25,East,Cricket Bat,Sports,5,641.89,Online
+INV1126,2023-07-08,West,Jacket,Clothing,7,660.54,Retail
+INV1127,2023-03-10,West,Camera,Electronics,6,732.74,Retail
+INV1128,2023-03-17,West,Dress,Clothing,3,760.27,Online
+INV1129,2023-07-04,North,Running Shoes,Sports,5,103.22,Online
+INV1130,2023-04-04,North,Tennis Racket,Sports,4,183.58,Retail
+INV1131,2023-08-06,South,Headphones,Electronics,5,478.74,Retail
+INV1132,2023-10-16,East,Dress,Clothing,1,404.52,Retail
+INV1133,2023-01-10,East,Basketball,Sports,6,638.74,Retail
+INV1134,2023-10-17,East,Camera,Electronics,4,380.87,Online
+INV1135,2023-09-07,North,Dining Table,Home,3,508.1,Online
+INV1136,2023-09-14,North,Laptop,Electronics,8,662.11,Online
+INV1137,2023-01-04,North,Jeans,Clothing,8,944.45,Online
+INV1138,2023-09-15,West,Tablet,Electronics,1,868.53,Online
+INV1139,2023-06-09,West,Chair,Home,4,579.72,Online
+INV1140,2023-06-27,North,Jacket,Clothing,3,646.86,Online
+INV1141,2023-06-28,North,Lamp,Home,5,629.68,Retail
+INV1142,2023-03-06,West,T-Shirt,Clothing,1,654.97,Online
+INV1143,2023-02-12,North,Lamp,Home,1,48.57,Online
+INV1144,2023-08-30,North,Lamp,Home,3,343.19,Retail
+INV1145,2023-03-31,East,Tablet,Electronics,8,506.26882568807343,Retail
+INV1146,2023-03-31,North,Cricket Bat,Sports,2,268.09,Online
+INV1147,2023-07-15,West,Bed,Home,5,354.85,Online
+INV1148,2023-03-16,West,Shoes,Clothing,8,737.72,Retail
+INV1149,2023-10-04,West,Cricket Bat,Sports,9,552.49,Retail
+INV1150,2023-12-23,East,T-Shirt,Clothing,9,572.84,Retail
+INV1151,2023-08-15,West,Dress,Clothing,1,734.33,Retail
+INV1152,2023-02-05,East,Camera,Electronics,2,257.52,Retail
+INV1153,2023-04-06,South,Tennis Racket,Sports,8,868.45,Retail
+INV1154,2023-08-12,East,Chair,Home,5,246.21,Retail
+INV1155,2023-07-02,North,T-Shirt,Clothing,7,757.0,Online
+INV1156,2023-12-27,West,Running Shoes,Sports,1,538.98,Online
+INV1157,2023-03-25,West,Cricket Bat,Sports,9,326.85,Online
+INV1158,2023-07-06,North,Dining Table,Home,3,395.31,Retail
+INV1159,2023-08-21,South,Lamp,Home,3,100.37,Retail
+INV1160,2023-10-11,West,Bed,Home,4,577.7,Retail
+INV1161,2023-05-24,East,Basketball,Sports,5,100.79,Retail
+INV1162,2023-01-25,East,T-Shirt,Clothing,4,675.79,Online
+INV1163,2023-02-22,East,Tablet,Electronics,7,783.48,Online
+INV1164,2023-02-08,South,Dress,Clothing,5,499.48,Retail
+INV1165,2023-08-11,East,Laptop,Electronics,5,739.67,Retail
+INV1166,2023-08-09,South,Dining Table,Home,2,968.97,Retail
+INV1167,2023-01-09,North,Jacket,Clothing,1,110.11,Online
+INV1168,2023-01-07,North,Dining Table,Home,8,82.04,Retail
+INV1169,2023-10-10,North,Tablet,Electronics,2,90.54,Retail
+INV1170,2023-06-14,West,Cricket Bat,Sports,6,986.77,Retail
+INV1171,2023-12-31,South,Headphones,Electronics,1,881.56,Retail
+INV1172,2023-05-25,North,Camera,Electronics,7,986.14,Retail
+INV1173,2023-05-12,East,Laptop,Electronics,4,382.5,Online
+INV1174,2023-10-02,East,Laptop,Electronics,6,708.03,Online
+INV1175,2023-07-21,West,Shoes,Clothing,3,120.09,Retail
+INV1176,2023-06-22,West,Basketball,Sports,2,473.97,Retail
+INV1177,2023-02-27,East,Tablet,Electronics,4,127.63,Online
+INV1178,2023-11-13,South,Jacket,Clothing,9,746.77,Online
+INV1179,2023-12-14,South,Jeans,Clothing,9,381.12,Online
+INV1180,2023-11-08,South,Camera,Electronics,1,231.36,Retail
+INV1181,2023-05-14,West,Sofa,Home,5,52.97,Online
+INV1182,2023-08-01,East,Bed,Home,5,260.46,Online
+INV1183,2023-05-27,South,Lamp,Home,4,84.68,Online
+INV1184,2023-02-16,West,Tablet,Electronics,9,224.64,Online
+INV1185,2023-05-23,South,Dining Table,Home,1,631.28,Online
+INV1186,2023-09-16,North,Jacket,Clothing,7,54.99,Retail
+INV1187,2023-01-12,West,Camera,Electronics,8,400.58,Retail
+INV1188,2023-06-05,West,Lamp,Home,5,284.61,Retail
+INV1189,2023-12-14,West,Tablet,Electronics,4,469.06,Online
+INV1190,2023-07-05,West,Lamp,Home,2,273.28,Retail
+INV1191,2023-12-23,North,Laptop,Electronics,9,267.35,Online
+INV1192,2023-05-25,East,Laptop,Electronics,9,316.43,Retail
+INV1193,2023-07-31,West,Dining Table,Home,3,824.31,Retail
+INV1194,2023-03-23,West,Camera,Electronics,3,728.46,Retail
+INV1195,2023-10-30,West,Chair,Home,9,424.06,Online
+INV1196,2023-11-08,South,Bed,Home,2,556.07,Retail
+INV1197,2023-01-05,East,Running Shoes,Sports,7,417.14,Online
+INV1198,2023-03-06,West,Headphones,Electronics,2,987.4,Retail
+INV1199,2023-06-26,East,Cricket Bat,Electronics,5,752.08,Online
+INV1200,2023-08-05,West,Football,Sports,6,830.87,Online
+INV1201,2023-06-26,East,Cricket Bat,Sports,1,474.01,Online
+INV1202,2023-04-09,South,Lamp,Home,1,23.54,Online
+INV1203,2023-11-07,East,Cricket Bat,Sports,6,694.8,Online
+INV1204,2023-07-16,North,Jeans,Clothing,5,996.67,Retail
+INV1205,2023-01-23,North,Football,Sports,5,728.86,Online
+INV1206,2023-07-21,North,Football,Sports,3,254.87,Online
+INV1207,2023-03-19,West,Lamp,Home,9,137.87,Retail
+INV1208,2023-02-20,West,Cricket Bat,Sports,4,236.36,Online
+INV1209,2023-10-15,West,Dress,Clothing,2,364.58,Online
+INV1210,2023-03-13,South,Headphones,Electronics,7,674.86,Retail
+INV1211,2023-06-11,East,Sofa,Home,6,774.6,Retail
+INV1212,2023-11-02,East,Tennis Racket,Sports,1,556.39,Retail
+INV1213,2023-08-10,West,Chair,Home,9,594.06,Retail
+INV1214,2023-09-12,West,Dining Table,Home,7,757.59,Online
+INV1215,2023-12-07,West,Dress,Clothing,2,806.99,Online
+INV1216,2023-04-13,East,Cricket Bat,Sports,6,621.09,Retail
+INV1217,2023-08-14,South,Football,Sports,6,612.01,Online
+INV1218,2023-12-04,East,Camera,Electronics,3,905.12,Online
+INV1219,2023-11-04,West,Laptop,Electronics,9,518.85,Retail
+INV1220,2023-12-01,South,Camera,Electronics,7,528.37,Retail
+INV1221,2023-03-22,East,Football,Sports,5,798.51,Retail
+INV1222,2023-05-18,West,Bed,Home,8,843.67,Online
+INV1223,2023-09-30,North,Jacket,Clothing,4,464.54,Online
+INV1224,2023-02-03,North,Football,Sports,6,497.69,Online
+INV1225,2023-07-24,West,Jacket,Clothing,3,541.89,Online
+INV1226,2023-05-31,North,Sofa,Home,7,588.92,Retail
+INV1227,2023-01-08,East,Bed,Home,4,190.06,Online
+INV1228,2023-07-03,South,Running Shoes,Sports,9,897.82,Online
+INV1229,2023-07-14,South,T-Shirt,Clothing,1,605.92,Retail
+INV1230,2023-02-20,South,Running Shoes,Sports,3,823.57,Online
+INV1231,2023-04-02,South,Basketball,Sports,6,97.82,Retail
+INV1232,2023-01-01,East,Camera,Electronics,5,466.17,Retail
+INV1233,2023-12-12,South,Camera,Electronics,2,137.46,Retail
+INV1234,2023-08-06,East,Basketball,Sports,9,101.37,Retail
+INV1235,2023-02-16,East,Dress,Clothing,9,690.91,Retail
+INV1236,2023-02-25,North,Dress,Clothing,1,284.11,Retail
+INV1237,2023-09-14,East,Sofa,Home,8,750.78,Retail
+INV1238,2023-09-10,East,Tablet,Electronics,4,217.26,Online
+INV1239,2023-05-07,West,Dining Table,Home,8,489.68,Retail
+INV1240,2023-01-28,South,Shoes,Clothing,7,535.95,Retail
+INV1241,2023-12-31,South,Smartphone,Electronics,8,141.79,Retail
+INV1242,2023-01-03,West,Tablet,Electronics,7,516.56,Retail
+INV1243,2023-08-27,South,Headphones,Electronics,2,452.94,Retail
+INV1244,2023-08-15,West,Jeans,Clothing,3,250.05,Online
+INV1245,2023-04-29,East,Dining Table,Home,5,190.46,Retail
+INV1246,2023-02-08,West,Chair,Home,9,842.3,Online
+INV1247,2023-03-27,West,Laptop,Electronics,9,891.62,Online
+INV1248,2023-07-31,West,Sofa,Home,9,682.31,Retail
+INV1249,2023-03-08,North,Lamp,Home,9,503.46,Online
+INV1250,2023-04-21,West,Chair,Home,4,541.74,Retail
+INV1251,2023-02-03,East,Laptop,Electronics,8,590.67,Retail
+INV1252,2023-08-24,North,Lamp,Home,3,384.98,Online
+INV1253,2023-04-11,North,Basketball,Sports,6,900.65,Retail
+INV1254,2023-11-16,North,T-Shirt,Clothing,2,251.91,Online
+INV1255,2023-11-11,East,Football,Sports,6,609.72,Online
+INV1256,2023-10-16,South,Dress,Clothing,5,110.76,Retail
+INV1257,2023-07-17,East,Running Shoes,Sports,6,253.5,Online
+INV1258,2023-01-04,West,Camera,Electronics,8,897.8,Retail
+INV1259,2023-09-04,East,Headphones,Electronics,3,529.27,Online
+INV1260,2023-02-09,West,Tennis Racket,Sports,5,982.55,Retail
+INV1261,2023-08-11,North,Lamp,Home,6,403.88,Retail
+INV1262,2023-08-08,North,Basketball,Sports,4,15.25,Online
+INV1263,2023-04-28,North,Football,Sports,1,495.84,Online
+INV1264,2023-03-03,North,Headphones,Electronics,9,721.27,Online
+INV1265,2023-07-22,South,T-Shirt,Clothing,8,481.85,Online
+INV1266,2023-06-22,South,Jacket,Clothing,5,195.17,Online
+INV1267,2023-04-28,North,Dining Table,Home,4,431.18,Online
+INV1268,2023-08-13,East,T-Shirt,Clothing,4,249.99,Online
+INV1269,2023-02-16,South,Headphones,Electronics,1,614.51,Online
+INV1270,2023-11-16,East,Laptop,Electronics,6,585.43,Retail
+INV1271,2023-05-19,North,Dress,Clothing,4,327.44,Online
+INV1272,2023-09-16,North,Cricket Bat,Sports,1,375.54,Retail
+INV1273,2023-01-10,North,Running Shoes,Sports,5,72.74,Online
+INV1274,2023-06-21,North,Bed,Home,2,329.13,Online
+INV1275,2023-05-10,North,Cricket Bat,Sports,4,262.09,Retail
+INV1276,2023-04-11,North,Cricket Bat,Sports,9,762.63,Online
+INV1277,2023-02-07,North,Lamp,Home,7,796.35,Online
+INV1278,2023-04-05,North,Jacket,Clothing,1,852.22,Retail
+INV1279,2023-08-24,West,Bed,Home,2,133.05,Retail
+INV1280,2023-05-17,North,Tablet,Electronics,2,189.42,Online
+INV1281,2023-02-04,West,Tennis Racket,Sports,1,743.71,Retail
+INV1282,2023-03-01,East,Cricket Bat,Sports,8,829.66,Retail
+INV1283,2023-08-17,North,Bed,Home,3,172.62,Retail
+INV1284,2023-01-05,East,Dining Table,Home,3,668.55,Retail
+INV1285,2023-03-03,North,Smartphone,Electronics,4,323.03,Online
+INV1286,2023-02-11,West,Headphones,Electronics,9,686.15,Online
+INV1287,2023-11-24,North,Sofa,Home,7,716.64,Retail
+INV1288,2023-10-15,East,Football,Sports,3,627.86,Retail
+INV1289,2023-12-19,East,Sofa,Home,7,444.36,Online
+INV1290,2023-06-02,South,Tennis Racket,Sports,1,900.58,Online
+INV1291,2023-11-05,East,Sofa,Home,8,236.74,Retail
+INV1292,2023-02-08,South,Running Shoes,Sports,3,437.21,Online
+INV1293,2023-03-08,East,Laptop,Electronics,7,733.24,Retail
+INV1294,2023-02-11,East,Chair,Home,4,796.08,Online
+INV1295,2023-06-06,South,Shoes,Clothing,1,538.13,Retail
+INV1296,2023-08-19,North,T-Shirt,Clothing,4,997.72,Online
+INV1297,2023-04-07,South,Cricket Bat,Sports,5,780.79,Retail
+INV1298,2023-10-16,East,Jacket,Clothing,4,574.19,Retail
+INV1299,2023-01-10,East,Smartphone,Electronics,5,878.0,Online
+INV1300,2023-12-19,South,Smartphone,Electronics,6,823.04,Retail
+INV1301,2023-06-08,West,Cricket Bat,Sports,4,462.43,Retail
+INV1302,2023-07-03,West,Dining Table,Home,8,158.42,Online
+INV1303,2023-02-16,East,Football,Sports,4,725.03,Retail
+INV1304,2023-05-10,West,Sofa,Home,3,697.01,Online
+INV1305,2023-10-19,West,Smartphone,Electronics,5,828.53,Online
+INV1306,2023-09-11,East,Jeans,Clothing,8,587.56,Retail
+INV1307,2023-07-19,East,Sofa,Home,7,467.39,Online
+INV1308,2023-10-29,West,Tennis Racket,Sports,8,510.83,Online
+INV1309,2023-04-21,West,Shoes,Clothing,8,873.4,Retail
+INV1310,2023-12-22,North,Football,Sports,4,792.18,Retail
+INV1311,2023-10-20,North,Football,Sports,8,654.85,Retail
+INV1312,2023-04-02,West,Cricket Bat,Sports,9,429.89,Retail
+INV1313,2023-01-29,North,Football,Sports,8,842.04,Retail
+INV1314,2023-09-24,South,Basketball,Sports,7,131.58,Online
+INV1315,2023-04-11,West,Laptop,Electronics,5,173.87,Retail
+INV1316,2023-07-01,West,Camera,Electronics,7,921.63,Retail
+INV1317,2023-11-15,East,Jacket,Clothing,6,523.65,Online
+INV1318,2023-05-29,North,Tablet,Electronics,9,746.81,Online
+INV1319,2023-07-21,East,Dining Table,Home,4,789.91,Online
+INV1320,2023-06-03,North,Cricket Bat,Clothing,9,123.12,Online
+INV1321,2023-09-01,South,T-Shirt,Clothing,9,864.88,Online
+INV1322,2023-10-21,West,Running Shoes,Sports,2,471.04,Retail
+INV1323,2023-12-13,East,Dining Table,Home,1,591.2,Retail
+INV1324,2023-12-30,North,Cricket Bat,Sports,3,255.74,Retail
+INV1325,2023-01-25,East,Headphones,Electronics,7,173.86,Online
+INV1326,2023-12-10,East,Cricket Bat,Sports,1,368.77,Online
+INV1327,2023-03-04,North,Chair,Home,6,227.9,Online
+INV1328,2023-02-18,North,Cricket Bat,Sports,7,975.79,Online
+INV1329,2023-12-27,West,Jacket,Clothing,1,561.73,Retail
+INV1330,2023-12-08,South,Camera,Electronics,8,507.17,Online
+INV1331,2023-09-14,East,Tablet,Electronics,7,432.52,Online
+INV1332,2023-07-30,North,Dress,Clothing,1,46.18,Retail
+INV1333,2023-10-13,South,Chair,Home,8,591.58,Retail
+INV1334,2023-09-14,West,Basketball,Sports,3,458.76,Online
+INV1335,2023-07-13,East,Headphones,Electronics,6,446.36,Online
+INV1336,2023-04-24,West,Chair,Home,6,767.7,Online
+INV1337,2023-05-12,East,Tablet,Electronics,1,341.02,Online
+INV1338,2023-02-24,East,Bed,Home,7,755.71,Online
+INV1339,2023-09-23,North,Lamp,Home,3,647.56,Retail
+INV1340,2023-03-28,East,Shoes,Clothing,7,164.59,Online
+INV1341,2023-06-27,West,Sofa,Home,7,662.33,Retail
+INV1342,2023-11-17,East,Jeans,Clothing,9,229.75,Retail
+INV1343,2023-09-12,West,Jeans,Clothing,8,113.07,Online
+INV1344,2023-08-27,South,Headphones,Electronics,5,186.76,Online
+INV1345,2023-04-07,North,Lamp,Home,8,108.45,Online
+INV1346,2023-04-06,West,Jeans,Clothing,8,725.04,Online
+INV1347,2023-04-30,South,Football,Sports,4,944.97,Retail
+INV1348,2023-07-01,East,Dress,Clothing,5,506.26882568807343,Retail
+INV1349,2023-11-07,West,Shoes,Clothing,2,22.87,Online
+INV1350,2023-09-20,East,Tennis Racket,Sports,1,215.81,Retail
+INV1351,2023-05-27,West,Basketball,Sports,3,587.21,Retail
+INV1352,2023-07-07,West,Jeans,Clothing,2,893.74,Online
+INV1353,2023-10-30,East,Camera,Electronics,5,348.4,Retail
+INV1354,2023-08-22,North,Headphones,Electronics,2,369.43,Retail
+INV1355,2023-04-29,South,Bed,Home,4,627.91,Online
+INV1356,2023-09-13,West,Laptop,Electronics,9,441.77,Retail
+INV1357,2023-12-21,East,Camera,Electronics,4,506.26882568807343,Online
+INV1358,2023-12-30,West,Dining Table,Home,8,123.1,Retail
+INV1359,2023-06-07,North,Dining Table,Home,8,985.51,Online
+INV1360,2023-08-03,East,Headphones,Electronics,1,489.93,Online
+INV1361,2023-07-28,South,Headphones,Electronics,9,546.22,Retail
+INV1362,2023-08-25,South,Cricket Bat,Sports,9,265.31,Online
+INV1363,2023-09-03,North,Headphones,Electronics,6,836.58,Online
+INV1364,2023-01-04,South,Football,Sports,2,279.58,Retail
+INV1365,2023-03-16,South,Sofa,Home,6,915.16,Online
+INV1366,2023-12-07,South,Running Shoes,Sports,4,503.11,Retail
+INV1367,2023-02-03,North,Camera,Electronics,1,411.2,Online
+INV1368,2023-03-17,South,Jacket,Clothing,7,115.51,Retail
+INV1369,2023-12-08,North,Dining Table,Home,5,271.05,Retail
+INV1370,2023-10-14,South,Tablet,Electronics,6,734.86,Retail
+INV1371,2023-04-08,North,Camera,Electronics,9,499.33,Retail
+INV1372,2023-06-22,North,Basketball,Sports,1,424.58,Retail
+INV1373,2023-07-09,North,Sofa,Home,2,174.62,Retail
+INV1374,2023-12-29,South,Tablet,Electronics,1,91.97,Retail
+INV1375,2023-10-19,South,Headphones,Electronics,3,252.9,Retail
+INV1376,2023-05-29,South,Cricket Bat,Sports,8,442.82,Online
+INV1377,2023-06-13,South,Camera,Electronics,1,724.32,Online
+INV1378,2023-08-20,East,T-Shirt,Clothing,3,949.81,Online
+INV1379,2023-02-24,North,Chair,Home,8,937.46,Retail
+INV1380,2023-03-10,West,Sofa,Home,8,222.79,Online
+INV1381,2023-02-05,East,Sofa,Home,4,170.39,Retail
+INV1382,2023-09-01,East,Headphones,Electronics,1,501.4,Retail
+INV1383,2023-12-31,West,Cricket Bat,Sports,2,627.1,Retail
+INV1384,2023-03-14,South,Cricket Bat,Sports,9,358.02,Retail
+INV1385,2023-05-09,East,Camera,Electronics,9,707.88,Online
+INV1386,2023-04-14,West,Shoes,Clothing,9,253.94,Retail
+INV1387,2023-05-11,East,Smartphone,Electronics,2,801.42,Retail
+INV1388,2023-06-21,East,Bed,Home,3,279.42,Retail
+INV1389,2023-12-20,South,Basketball,Sports,3,321.45,Retail
+INV1390,2023-11-01,North,Lamp,Home,1,950.73,Retail
+INV1391,2023-11-07,East,Smartphone,Electronics,1,193.28,Retail
+INV1392,2023-11-14,East,T-Shirt,Clothing,8,760.81,Online
+INV1393,2023-05-29,West,Laptop,Electronics,1,662.2,Online
+INV1394,2023-07-17,South,Chair,Home,8,257.17,Retail
+INV1395,2023-03-30,North,Dress,Clothing,9,944.62,Retail
+INV1396,2023-02-16,East,Football,Sports,7,999.36,Online
+INV1397,2023-10-09,East,Basketball,Sports,5,478.48,Retail
+INV1398,2023-09-27,South,Smartphone,Electronics,5,733.71,Online
+INV1399,2023-06-25,West,Running Shoes,Sports,8,971.35,Online
+INV1400,2023-08-03,East,Bed,Home,2,747.61,Online
+INV1401,2023-04-13,East,Tennis Racket,Sports,1,653.67,Online
+INV1402,2023-06-01,South,Camera,Electronics,3,565.07,Online
+INV1403,2023-10-28,West,Headphones,Electronics,2,886.15,Retail
+INV1404,2023-06-20,North,Chair,Home,8,446.62,Online
+INV1405,2023-12-30,South,Lamp,Home,7,322.14,Online
+INV1406,2023-01-04,North,Jeans,Clothing,6,325.56,Online
+INV1407,2023-07-29,West,Headphones,Electronics,1,887.12,Retail
+INV1408,2023-04-18,West,Shoes,Clothing,2,34.16,Online
+INV1409,2023-06-19,North,Bed,Home,2,31.06,Retail
+INV1410,2023-09-04,West,Running Shoes,Sports,2,939.68,Online
+INV1411,2023-08-15,South,Sofa,Home,7,19.39,Retail
+INV1412,2023-01-29,West,Dining Table,Home,1,407.91,Online
+INV1413,2023-09-02,South,Running Shoes,Sports,9,584.95,Online
+INV1414,2023-08-24,North,Jacket,Clothing,9,770.59,Online
+INV1415,2023-12-25,South,Dining Table,Home,4,740.21,Retail
+INV1416,2023-06-26,East,Headphones,Electronics,3,472.64,Online
+INV1417,2023-06-07,East,Jacket,Clothing,2,303.35,Online
+INV1418,2023-10-20,South,Jeans,Clothing,9,284.49,Retail
+INV1419,2023-03-14,North,Smartphone,Electronics,1,397.71,Online
+INV1420,2023-05-20,East,Shoes,Clothing,5,788.48,Retail
+INV1421,2023-07-17,North,Cricket Bat,Sports,7,880.33,Retail
+INV1422,2023-10-29,East,Tennis Racket,Sports,8,472.73,Retail
+INV1423,2023-11-29,East,Football,Sports,2,175.36,Online
+INV1424,2023-02-21,South,Cricket Bat,Sports,4,239.35,Retail
+INV1425,2023-05-28,West,Jacket,Clothing,6,611.66,Online
+INV1426,2023-11-26,East,Chair,Home,2,390.25,Retail
+INV1427,2023-08-29,South,Lamp,Home,3,827.94,Online
+INV1428,2023-01-05,East,Dress,Clothing,5,633.48,Online
+INV1429,2023-08-03,East,Tennis Racket,Sports,1,523.08,Online
+INV1430,2023-01-20,North,Headphones,Electronics,1,182.16,Retail
+INV1431,2023-06-27,West,Jeans,Clothing,2,699.06,Retail
+INV1432,2023-08-04,East,Jeans,Clothing,3,817.67,Retail
+INV1433,2023-09-26,West,Basketball,Sports,8,750.39,Retail
+INV1434,2023-03-30,North,Camera,Electronics,9,895.97,Retail
+INV1435,2023-12-23,South,Shoes,Clothing,2,462.86,Retail
+INV1436,2023-11-19,North,Headphones,Electronics,9,53.93,Retail
+INV1437,2023-08-14,West,Lamp,Home,9,335.76,Online
+INV1438,2023-01-25,North,Tennis Racket,Sports,5,737.86,Retail
+INV1439,2023-08-14,East,Basketball,Sports,8,260.12,Online
+INV1440,2023-02-07,West,Tablet,Electronics,8,698.76,Online
+INV1441,2023-06-25,East,Sofa,Home,2,90.24,Retail
+INV1442,2023-11-12,West,Lamp,Home,5,991.56,Online
+INV1443,2023-04-24,South,Camera,Electronics,8,884.08,Retail
+INV1444,2023-11-14,East,Dining Table,Home,3,826.43,Online
+INV1445,2023-02-25,West,Smartphone,Electronics,8,681.24,Online
+INV1446,2023-12-13,South,Bed,Home,1,879.84,Retail
+INV1447,2023-05-27,South,Jacket,Clothing,8,252.83,Retail
+INV1448,2023-02-28,South,Running Shoes,Sports,9,340.67,Retail
+INV1449,2023-02-14,East,Running Shoes,Sports,9,930.79,Retail
+INV1450,2023-12-22,West,Headphones,Electronics,6,197.33,Retail
+INV1451,2023-05-13,North,Running Shoes,Sports,9,38.95,Retail
+INV1452,2023-01-23,North,Basketball,Sports,5,746.07,Online
+INV1453,2023-03-23,North,Tennis Racket,Sports,4,560.62,Retail
+INV1454,2023-03-18,South,T-Shirt,Clothing,7,201.2,Online
+INV1455,2023-01-13,South,Camera,Electronics,1,564.25,Retail
+INV1456,2023-12-26,West,Dress,Clothing,2,637.67,Online
+INV1457,2023-12-10,West,Football,Sports,3,137.16,Online
+INV1458,2023-03-15,South,Bed,Home,9,963.36,Retail
+INV1459,2023-11-15,East,Dress,Clothing,5,111.48,Retail
+INV1460,2023-07-15,East,Lamp,Home,4,691.01,Retail
+INV1461,2023-08-30,South,Jacket,Clothing,4,307.95,Retail
+INV1462,2023-01-17,South,Chair,Home,6,711.49,Online
+INV1463,2023-07-12,West,Bed,Home,6,624.71,Retail
+INV1464,2023-07-29,East,Sofa,Home,2,990.25,Retail
+INV1465,2023-06-24,West,Dining Table,Home,4,651.1,Retail
+INV1466,2023-01-07,North,Sofa,Home,1,330.37,Retail
+INV1467,2023-03-20,West,Bed,Home,3,259.98,Online
+INV1468,2023-01-26,South,Lamp,Home,2,280.89,Retail
+INV1469,2023-10-12,South,Tablet,Electronics,4,431.92,Online
+INV1470,2023-02-08,South,Tablet,Electronics,7,827.66,Online
+INV1471,2023-03-16,South,Smartphone,Electronics,4,841.55,Retail
+INV1472,2023-06-24,East,Football,Sports,4,657.97,Online
+INV1473,2023-01-27,North,Dress,Clothing,3,951.35,Retail
+INV1474,2023-08-24,West,Jacket,Clothing,8,438.01,Retail
+INV1475,2023-01-21,East,Smartphone,Electronics,5,642.14,Online
+INV1476,2023-09-19,North,Dress,Clothing,3,281.47,Online
+INV1477,2023-09-14,North,Cricket Bat,Sports,6,237.66,Online
+INV1478,2023-06-12,East,Smartphone,Electronics,1,655.15,Retail
+INV1479,2023-01-12,North,Cricket Bat,Home,2,865.71,Retail
+INV1480,2023-07-27,West,Shoes,Clothing,8,167.65,Retail
+INV1481,2023-05-25,East,T-Shirt,Clothing,5,162.12,Retail
+INV1482,2023-01-27,South,Basketball,Sports,2,763.41,Online
+INV1483,2023-12-15,North,Chair,Home,5,912.72,Online
+INV1484,2023-02-15,South,Cricket Bat,Sports,9,11.22,Retail
+INV1485,2023-09-30,North,Football,Sports,4,436.0,Online
+INV1486,2023-06-15,South,Basketball,Sports,9,169.22,Online
+INV1487,2023-08-02,North,Bed,Home,6,332.67,Online
+INV1488,2023-12-10,West,Chair,Home,8,317.26,Retail
+INV1489,2023-07-24,North,Chair,Home,1,21.5,Online
+INV1490,2023-10-01,North,Camera,Electronics,2,485.14,Retail
+INV1491,2023-04-05,South,Running Shoes,Sports,6,298.75,Retail
+INV1492,2023-10-28,North,Chair,Home,9,861.52,Online
+INV1493,2023-04-12,South,Dress,Clothing,9,49.22,Online
+INV1494,2023-08-02,West,Bed,Home,3,113.88,Retail
+INV1495,2023-03-17,South,Shoes,Clothing,9,575.2,Online
+INV1496,2023-03-21,West,Sofa,Home,6,621.97,Online
+INV1497,2023-05-28,North,Shoes,Clothing,1,564.05,Online
+INV1498,2023-08-30,East,Lamp,Home,1,522.53,Retail
+INV1499,2023-10-16,North,Shoes,Clothing,9,357.12,Retail
+INV1500,2023-03-18,North,Football,Sports,4,364.22,Retail
+INV1501,2023-04-13,South,Cricket Bat,Sports,2,977.69,Online
+INV1502,2023-03-31,West,Sofa,Home,2,823.23,Retail
+INV1503,2023-04-16,East,Laptop,Electronics,7,673.68,Online
+INV1504,2023-12-26,North,Basketball,Sports,3,897.26,Online
+INV1505,2023-01-09,North,Camera,Electronics,6,620.44,Online
+INV1506,2023-08-11,East,Tennis Racket,Sports,9,711.97,Retail
+INV1507,2023-09-21,West,Bed,Home,8,716.95,Retail
+INV1508,2023-11-14,West,Football,Sports,4,346.06,Online
+INV1509,2023-09-08,East,Laptop,Electronics,7,664.21,Retail
+INV1510,2023-07-27,South,T-Shirt,Clothing,4,601.5,Online
+INV1511,2023-01-22,East,Running Shoes,Sports,3,50.35,Retail
+INV1512,2023-07-07,West,Jeans,Clothing,2,69.75,Retail
+INV1513,2023-03-28,East,Jacket,Clothing,9,873.07,Online
+INV1514,2023-05-02,North,Camera,Electronics,3,976.11,Online
+INV1515,2023-12-22,South,T-Shirt,Clothing,8,873.11,Online
+INV1516,2023-11-05,North,Running Shoes,Sports,7,53.23,Online
+INV1517,2023-10-27,South,Camera,Electronics,2,30.65,Retail
+INV1518,2023-07-30,South,T-Shirt,Clothing,6,338.99,Online
+INV1519,2023-11-08,East,Shoes,Clothing,9,498.34,Retail
+INV1520,2023-07-21,East,Jacket,Clothing,3,683.43,Online
+INV1521,2023-04-03,South,Basketball,Sports,6,40.35,Retail
+INV1522,2023-12-19,North,Dress,Clothing,7,468.0,Retail
+INV1523,2023-12-16,North,Bed,Home,5,729.9,Retail
+INV1524,2023-01-24,West,Tennis Racket,Sports,4,632.48,Retail
+INV1525,2023-08-08,West,Shoes,Clothing,4,509.8,Retail
+INV1526,2023-02-19,South,Jacket,Clothing,1,518.86,Online
+INV1527,2023-04-15,West,Tablet,Electronics,4,39.1,Retail
+INV1528,2023-12-20,West,Dress,Clothing,4,874.69,Online
+INV1529,2023-09-19,East,Jacket,Clothing,7,284.06,Online
+INV1530,2023-07-05,West,Sofa,Home,6,365.56,Online
+INV1531,2023-05-11,North,Bed,Home,2,635.24,Online
+INV1532,2023-08-13,North,Shoes,Clothing,3,778.24,Online
+INV1533,2023-04-10,West,Jacket,Clothing,7,636.22,Retail
+INV1534,2023-01-14,North,Jeans,Clothing,2,189.17,Online
+INV1535,2023-11-21,West,Shoes,Clothing,6,497.36,Online
+INV1536,2023-11-14,West,Shoes,Clothing,6,872.04,Retail
+INV1537,2023-04-21,East,Cricket Bat,Sports,8,583.62,Retail
+INV1538,2023-03-25,East,Chair,Home,2,104.31,Retail
+INV1539,2023-05-25,East,Camera,Electronics,1,969.72,Retail
+INV1540,2023-03-07,South,Chair,Home,3,660.17,Retail
+INV1541,2023-06-13,North,Jeans,Clothing,7,459.25,Online
+INV1542,2023-01-10,East,Basketball,Sports,3,447.6,Online
+INV1543,2023-03-21,South,Dining Table,Home,9,436.58,Retail
+INV1544,2023-10-03,South,Running Shoes,Sports,8,620.97,Retail
+INV1545,2023-01-01,East,Cricket Bat,Sports,9,175.37,Retail
+INV1546,2023-10-11,South,Dining Table,Home,9,609.48,Online
+INV1547,2023-06-24,West,Shoes,Clothing,5,538.18,Online
+INV1548,2023-11-01,North,Smartphone,Electronics,1,708.33,Online
+INV1549,2023-11-08,West,Jeans,Clothing,6,213.78,Online
